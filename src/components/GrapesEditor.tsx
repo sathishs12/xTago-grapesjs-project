@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import grapesjs from "grapesjs";
 import 'grapesjs/dist/css/grapes.min.css';
-import './GrapesEditor.css'; // 👈 we'll define styles here
+import './GrapesEditor.css';
 import { motion } from "framer-motion";
 
 const PRIMARY_COLOR = "#02343F"; // Dark teal/navy
@@ -218,7 +218,6 @@ const GrapesEditor: React.FC = () => {
       <div className="sidebar">
         <h2 className="sidebar-title">Components</h2>
         <button className="export-button" onClick={exportHtml}>Export HTML</button>
-        {/* {loading && <div className="loading-box">Loading...</div>}/ */}
         <div id="blocks" className="blocks-container"></div>
       </div>
 
