@@ -1,0 +1,54 @@
+App.css
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.grapesjs-container {
+  height: 100vh;
+}
+
+.custom-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  background-color: #fff;
+  transition: transform 0.3s;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px);
+}
+
+.custom-card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.custom-card h3 {
+  font-size: 1.5rem;
+  margin: 16px 0 8px;
+}
+
+.custom-card p {
+  font-size: 1rem;
+  margin: 0 16px 16px;
+  color: #555;
+}
+
+.custom-card .btn {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 8px 24px;
+  background-color: #1976d2;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.custom-card .btn:hover {
+  background-color: #115293;
+}
